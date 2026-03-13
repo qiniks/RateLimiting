@@ -1,0 +1,5 @@
+{
+  "name": "Rate Limiter Visualizer",
+  "description": "Interactive visualizations of common rate limiting algorithms: Token Bucket, Leaking Bucket, Fixed Window, Sliding Window Log, and Sliding Window Counter.",
+  "requestFramePermissions": []
+}
